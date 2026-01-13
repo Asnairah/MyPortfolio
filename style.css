@@ -1,0 +1,14 @@
+body {
+    font-family: Times New Roman, sans-serif;
+    margin-top: 25px;
+}
+
+h2 {
+    color: rgb(108, 108, 174);
+    margin-top: 25px;
+}
+
+ul {
+    list-style-type: square;
+    margin-left: 25px;
+}
